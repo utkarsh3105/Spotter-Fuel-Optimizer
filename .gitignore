@@ -1,0 +1,50 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local database
+db.sqlite3
+db.sqlite3-journal
+
+# IDE settings
+.vscode/
+.idea/
+
+# Assessment dataset
+fuel-prices-for-be-assessment.csv
+
+# Downloaded geographic data
+data/*.zip
+data/geography/
+data/osm/
+
+# Generated maps
+media/maps/
+
+# Temporary files
+*.log
+*_backup.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary setup verification
+setup_test.sqlite3*
+config/test_setup_settings.py
+
+# Local Postman workspace
+fuel_optimizer/.postman/
+fuel_optimizer/postman/
